@@ -1,0 +1,54 @@
+<section class="flex">
+  <div class="content">
+    <h2>Завдання</h2>
+    <p>Базовий клас: Зошит (поле: назва, кількість аркушів -k)<br>
+      Метод: Вартість: 15 k<br>Нащадок: Загальна (поле - матеріал обкладинки)<br>
+      Зміни в нащадках: Змінити вартість з урахуванням надбавки за обкладинку на
+      50грн.</p>
+  </div>
+</section>
+<section class="flex">
+  <div class="form-container">
+    <h2>Базовий клас: Зошит</h2>
+
+    <label>Назва:</label>
+    <input type="text" #baseName>
+
+    <label>Кількість аркушів (k):</label>
+    <input type="number" #baseK>
+
+    <button
+      class="but"
+      (click)="createBaseNotebook(baseName.value, baseK.value)">
+      Обрахувати вартість
+    </button>
+
+    <div class="result">
+      <p>{{ baseResult }}</p>
+    </div>
+  </div>
+
+  <div class="form-container">
+    <h2>Похідний клас: Загальний зошит</h2>
+
+    <label>Назва:</label>
+    <input type="text" #genName>
+
+    <label>Кількість аркушів (k):</label>
+    <input type="number" #genK>
+
+    <label>Матеріал обкладинки:</label>
+    <input type="text" #genCover>
+
+    <button
+      class="but"
+      (click)="createGeneralNotebook(genName.value, genK.value, genCover.value)">
+      Обрахувати вартість
+    </button>
+
+    <div class="result" >
+      <p>{{ generalResult }}</p>
+    </div>
+  </div>
+</section>
+

@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Montserrat:wght@300;400;600&display=swap');
+
+* {
+  font-family: 'Poppins', 'Montserrat', sans-serif;
+  box-sizing: border-box;
+}
+
+body, :host {
+  background: linear-gradient(135deg, #ffb3d6, #fff6fb, #ffeef7);
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+h2 {
+  color: #d36da8;
+  font-weight: 600;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+p {
+  color: #8a4c6c;
+  line-height: 1.6;
+  font-weight: 300;
+  font-size: 15px;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.content {
+  background: rgba(255, 240, 248, 0.9);
+  padding: 25px 30px;
+  border-radius: 25px;
+  max-width: 800px;
+  border: 2px solid #ffd0e5;
+  box-shadow: 0 8px 25px rgba(223, 138, 179, 0.5);
+
+}
+
+.form-container {
+  background: rgba(255, 240, 248, 0.8);
+  padding: 30px;
+  width: 450px;
+
+  border-radius: 28px;
+  border: 2px solid #ffd6e8;
+  box-shadow: 0 10px 25px rgba(214, 108, 158, 0.15);
+  backdrop-filter: blur(8px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(214, 108, 158, 0.25);
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  color: #c45e95;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 2px solid #ffd3e9;
+  outline: none;
+  font-size: 14px;
+  background: #fffafd;
+  color: #74395c;
+  transition: border 0.25s, box-shadow 0.25s;
+}
+
+input:hover {
+  border-color: #e27cb0;
+  box-shadow: 0 0 10px rgba(214, 108, 158, 0.25);
+}
+
+.but {
+  margin-top: 18px;
+  width: 100%;
+  padding: 12px;
+
+  background: linear-gradient(135deg, #ffb3d6, #ff8ec4);
+  color: white;
+
+  border: none;
+  border-radius: 15px;
+
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+
+  letter-spacing: 0.4px;
+  transition: 0.25s;
+  box-shadow: 0 6px 15px rgba(214, 108, 158, 0.25);
+}
+
+.but:hover {
+  background: linear-gradient(135deg, #ff96c7, #ff7bb8);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(214, 108, 158, 0.35);
+}
+
+.result {
+  margin-top: 20px;
+  padding: 12px;
+
+  background: rgba(255, 225, 237, 0.9);
+  border-radius: 14px;
+  border: 2px solid #ffd1e9;
+
+  box-shadow: 0 5px 12px rgba(214, 108, 158, 0.15);
+}
+
+@media (max-width: 900px) {
+  .flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+}
